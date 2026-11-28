@@ -1,0 +1,13 @@
+# Personal, never shared
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Saved command output
+.logs/
+
+# System
+.DS_Store
