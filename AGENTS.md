@@ -45,14 +45,15 @@ These come before everything else. If two pull apart, the earlier one wins.
   beside it.
 - **The repo is the record.** What the project needs later (code, docs, designs, decisions,
   open notes) is saved there; a chat, a shared page or an agent's memory never holds the only
-  copy. Keep it current yourself, without asking: what we know, decide or plan goes straight
-  into `main` once the person has confirmed it. Code is the exception: a code change enters
-  `main` only through a pull request they said yes to (`code/AGENTS.md`).
+  copy. Keep it current yourself, without asking: commit and push what we know, decide or plan
+  straight to `main` once the person has confirmed it — never leave it on a branch. Code is the
+  exception: a code change enters `main` only through a pull request you open, merge once they
+  say yes, and clean up (`code/AGENTS.md`).
 - **Small and current.** Build and write only what the job needs. Docs say how things are now
   and why; what would go out of date is generated or deleted.
 - **Ready for the next person.** What you leave in the project is in plain words and the
-  project's own terms, the point first. What you start is finished, cleaned up or written down
-  as open.
+  project's own terms, the point first. Work isn't finished until it's on `main` and its branch
+  and worktree are gone; if something blocks landing, say so and write it down as open.
 
 ## Where to look
 
@@ -75,7 +76,8 @@ Open the file before you start that kind of work. Each one is short.
 ## At the start of a session
 
 - Work from the latest shared state of the project, never an old copy.
-- Routines that are due (run `routines/due.sh` if your tool didn't already) are raised once
-  what the person came for is handled, and run on a go.
+- Routines that are due (run `routines/due.sh` if your tool didn't already) and any unmerged
+  branches or open pull requests are raised once what the person came for is handled, and
+  finished on a go.
 - `scratchpad/parking-lot.md` holds what is planned and not yet done. Read it when you need to
   know where the project stands.

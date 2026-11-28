@@ -45,8 +45,12 @@ Design follows the same structure as everything else; the code is its one home.
 ## Code
 - **Code work happens in its own git worktree, outside the project folder.** The project folder
   stays on `main`, so what we know can be saved there at any time. A note that describes a code
-  change travels in its pull request; any other note in an `AGENTS.md` under `code/` goes
-  straight into `main`.
+  change travels in its pull request; any other note in an `AGENTS.md` under `code/` is
+  committed and pushed straight to `main`.
+- **You land the pull request.** Once checks pass, open the pull request, ask the person for a
+  yes, merge it yourself, and remove the branch and worktree. Stopping after a push leaves work
+  stranded; if anything stops you from opening or merging it, say so and park the blocker in
+  `scratchpad/parking-lot.md`.
 - **Permissions are enforced where the data is.** Hiding a button is not protection.
 - What comes in from outside (visitor input, uploads, other services, AI output) is checked
   where it comes in.
